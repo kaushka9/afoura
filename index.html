@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محمد عفورة لتجارة الحديد</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1400&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    max-width:850px;
+    animation:fade 1.5s ease;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:25px;
+    color:#ffb400;
+    text-shadow:0 0 20px rgba(255,180,0,0.5);
+}
+
+.hero p{
+    font-size:24px;
+    line-height:2;
+    color:#eee;
+}
+
+.hero a{
+    display:inline-block;
+    margin-top:35px;
+    padding:16px 40px;
+    background:#ffb400;
+    color:#111;
+    text-decoration:none;
+    font-size:22px;
+    border-radius:14px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.hero a:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px rgba(255,180,0,0.5);
+}
+
+.section{
+    padding:90px 20px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:45px;
+    margin-bottom:25px;
+    color:#ffb400;
+}
+
+.section p{
+    max-width:950px;
+    margin:auto;
+    font-size:21px;
+    line-height:2;
+    color:#ccc;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    margin-top:60px;
+}
+
+.card{
+    background:#1c1c1c;
+    padding:35px;
+    border-radius:22px;
+    border:1px solid #333;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 30px rgba(255,180,0,0.2);
+}
+
+.card h3{
+    color:#ffb400;
+    margin-bottom:18px;
+    font-size:30px;
+}
+
+.card p{
+    font-size:18px;
+    color:#bbb;
+    line-height:1.8;
+}
+
+footer{
+    background:#000;
+    padding:30px;
+    text-align:center;
+    color:#888;
+    font-size:18px;
+}
+
+/* زر الواتساب */
+
+.whatsapp-btn{
+    position:fixed;
+    bottom:25px;
+    left:25px;
+    background:#25D366;
+    color:white;
+    padding:16px 30px;
+    border-radius:60px;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    box-shadow:0 0 25px rgba(37,211,102,0.6);
+    transition:0.3s;
+    z-index:999;
+}
+
+.whatsapp-btn:hover{
+    transform:scale(1.1);
+}
+
+/* حركة ظهور */
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* موبايل */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.section h2{
+    font-size:34px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>محمد عفورة لتجارة الحديد</h1>
+
+<p>
+نحن متخصصون في تجارة الحديد وتوفير أفضل أنواع الحديد للمشاريع
+السكنية والتجارية والصناعية، مع الالتزام بأعلى معايير الجودة،
+والدقة في المواعيد، والأسعار المناسبة لجميع العملاء.
+</p>
+
+<a href="https://wa.me/905346183275" target="_blank">
+تواصل الآن
+</a>
+
+</div>
+
+</header>
+
+<section class="section">
+
+<h2>من نحن</h2>
+
+<p>
+مؤسسة محمد عفورة لتجارة الحديد تقدم خدمات احترافية في بيع وتوريد
+الحديد بجميع أنواعه، مع خبرة في تلبية احتياجات المقاولين وأصحاب
+المشاريع الكبيرة والصغيرة، ونسعى دائماً لبناء الثقة والجودة مع عملائنا.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>حديد تسليح</h3>
+<p>
+نوفر جميع مقاسات حديد التسليح بجودة عالية وأسعار منافسة.
+</p>
+</div>
+
+<div class="card">
+<h3>توريد سريع</h3>
+<p>
+خدمة توصيل سريعة ومنظمة للمشاريع والمحال التجارية.
+</p>
+</div>
+
+<div class="card">
+<h3>أفضل الأسعار</h3>
+<p>
+أسعار مناسبة مع ضمان الجودة والالتزام بالمواصفات المطلوبة.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 جميع الحقوق محفوظة | محمد عفورة لتجارة الحديد
+</footer>
+
+<!-- زر واتساب -->
+
+<a href="https://wa.me/905346183275" class="whatsapp-btn" target="_blank">
+📞 تواصل واتساب
+</a>
+
+</body>
+</html>
